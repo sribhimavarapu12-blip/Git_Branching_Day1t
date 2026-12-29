@@ -9,8 +9,17 @@ function addTask() {
     }
 
     const li = document.createElement("li");
-    li.textContent = task;
 
+    const taskText = document.createElement("span");
+    taskText.textContent = task;
+
+    // Mark task as completed
+    taskText.addEventListener("click", function () {
+        taskText.classList.toggle("completed");
+    });
+
+    li.appendChild(taskText);
     document.getElementById("taskList").appendChild(li);
+
     input.value = "";
 }

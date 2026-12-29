@@ -46,3 +46,11 @@ li {
     background: #e2e8f0;
     border-radius: 6px;
 }
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.6;
+    cursor: pointer;
+}
+
