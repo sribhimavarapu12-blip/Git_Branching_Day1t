@@ -53,4 +53,14 @@ li {
     opacity: 0.6;
     cursor: pointer;
 }
+#errorMessage {
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
 

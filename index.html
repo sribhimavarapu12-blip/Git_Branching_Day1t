@@ -9,16 +9,21 @@
 </head>
 <body>
     <div class="container">
-HEAD
-       <h1>My Personal Task Manager</h1>
-       <h1>Daily Task Planner</h1>
-feature/update-heading
+        <h1>Daily Task Planner</h1>
+
         <p>Organize your daily activities</p>
 
         <div class="task-input">
-            <input type="text" id="taskInput" placeholder="Enter a task">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task"
+            >
+
             <button onclick="addTask()">Add Task</button>
         </div>
+
+        <p id="errorMessage"></p>
 
         <ul id="taskList"></ul>
     </div>
