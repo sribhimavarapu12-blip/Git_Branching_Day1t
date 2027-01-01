@@ -1,23 +1,30 @@
 
 # Database ER Diagram
 
-## Entity: Task
+```mermaid
+erDiagram
+    TASK_MANAGER ||--o{ TASK : manages
 
-Attributes:
-- task_id (Primary Key)
-- title
-- completed
-- created_at
+    TASK_MANAGER {
+        int manager_id PK
+        string manager_name
+    }
 
-## Relationship
-
-One Task Manager manages multiple Tasks.
-
-Relationship: One-to-Many (1:N)
+    TASK {
+        int task_id PK
+        int manager_id FK
+        string title
+        boolean completed
+        datetime created_at
+    }
+```
 
 ## Explanation
 
-- task_id uniquely identifies each task.
-- title stores the task name.
-- completed stores the task status.
-- created_at stores the creation date.
+- TASK_MANAGER represents the task manager.
+- TASK represents an individual task.
+- manager_id is the primary key in TASK_MANAGER.
+- manager_id is a foreign key in TASK.
+- One Task Manager can manage multiple Tasks.
+
+Note: This is a proposed logical database design. The current application does not yet connect to a database.

@@ -1,35 +1,33 @@
 
-# UML Sequence Diagram
+# UML Sequence Diagram – Add Task
 
-## Add Task Process
+```mermaid
+sequenceDiagram
+    actor User
+    participant Input as Input Field
+    participant HTML as HTML Page
+    participant JS as JavaScript addTask()
+    participant Error as Error Message
+    participant List as Task List
 
-### Participants
-1. User
-2. HTML Page
-3. JavaScript
-4. Task Validator
-5. Task List
+    User->>Input: Enter task
+    User->>HTML: Click Add Task
+    HTML->>JS: Call addTask()
+    JS->>Input: Read and trim input
 
-### Sequence Flow
+    alt Input is empty
+        JS->>Error: Display error message
+        Error-->>User: Show Please enter a task!
+    else Input is valid
+        JS->>List: Create and append task
+        JS->>Input: Clear input field
+        List-->>User: Display updated task list
+    end
+```
 
-1. User enters a task in the input field.
-2. User clicks the Add Task button.
-3. HTML triggers the addTask() JavaScript function.
-4. JavaScript reads the user input.
-5. Task Validator checks the input.
+## Explanation
 
-### If Input Is Invalid
-6. Display "Please enter a task!" error message.
-7. Stop the process.
-
-### If Input Is Valid
-6. Create a new task list item.
-7. Add the task text to the list.
-8. Display the updated task list.
-9. Clear the input field.
-
-## Conclusion
-
-The sequence diagram explains how the user
-interacts with the Task Manager application
-when adding a new task.
+This diagram shows how a user adds a task.
+JavaScript validates the input.
+If the input is empty, an error message is displayed.
+If the input is valid, the task is added to the list.

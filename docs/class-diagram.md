@@ -1,34 +1,30 @@
+
 # UML Class Diagram
 
-## 1. Task Class
+```mermaid
+classDiagram
 
-Attributes:
-- id
-- title
-- completed
+class Task {
+    +int id
+    +string title
+    +boolean completed
+    +markComplete()
+}
 
-Methods:
-- markComplete()
-- deleteTask()
+class TaskManager {
+    +list tasks
+    +addTask()
+    +displayTasks()
+    +removeTask()
+}
 
-## 2. TaskManager Class
+class TaskValidator {
+    +validateTask()
+    +showError()
+}
 
-Attributes:
-- tasks
+TaskManager "1" --> "*" Task : manages
+TaskManager ..> TaskValidator : uses
+```
 
-Methods:
-- addTask()
-- displayTasks()
-- removeTask()
-
-## 3. TaskValidator Class
-
-Methods:
-- validateTask()
-- showError()
-
-## Relationships
-
-- TaskManager manages Task objects.
-- TaskValidator validates user input.
-- TaskManager uses TaskValidator.
+**Note:** These are logical design classes. The current JavaScript app does not yet implement separate class definitions.
