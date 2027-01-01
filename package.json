@@ -1,0 +1,28 @@
+{
+  "name": "git_branching_day1",
+  "version": "1.0.0",
+  "description": "Task Manager is a simple web application that helps users organize and manage their daily tasks.",
+  "main": "script.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sribhimavarapu12-blip/Git_Branching_Day1t.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sribhimavarapu12-blip/Git_Branching_Day1t/issues"
+  },
+  "homepage": "https://github.com/sribhimavarapu12-blip/Git_Branching_Day1t#readme",
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "vitest": "^5.1.2"
+  }
+}
