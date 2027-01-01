@@ -1,5 +1,5 @@
 
-# UML Sequence Diagram – Add Task
+# UML Sequence Diagram - Add Task
 
 ```mermaid
 sequenceDiagram
