@@ -1,12 +1,12 @@
 
-function addTask() {
+export function addTask() {
     const input = document.getElementById("taskInput");
     const taskList = document.getElementById("taskList");
     const errorMessage = document.getElementById("errorMessage");
 
     const task = input.value.trim();
 
-    // Validate user input
+    // Validate empty input
     if (task === "") {
         errorMessage.textContent = "Please enter a task!";
         errorMessage.style.color = "red";
@@ -33,3 +33,6 @@ function addTask() {
     // Clear input after adding task
     input.value = "";
 }
+
+// Make the function available to the HTML page
+window.addTask = addTask;
