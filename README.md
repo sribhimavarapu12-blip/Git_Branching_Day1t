@@ -1,41 +1,60 @@
+
 # Task Manager Web Application
 
-## About
-Task Manager is a simple web application that helps users organize and manage their daily activities.
+## Project Overview
+Task Manager is a simple web application that helps users organize and manage their daily tasks.
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
-- Git
-- GitHub
 
 ## Features
-- Add new tasks
-- Display tasks
-- Mark tasks as completed
-- Simple and user-friendly interface
+- Add new tasks.
+- Display tasks.
+- Mark tasks as completed.
+- Validate user input.
+- Display error messages for empty inputs.
+
+## UML Architecture Documentation
+
+The following UML diagrams are included:
+
+1. Class Diagram - Defines classes and their responsibilities.
+2. ER Diagram - Shows database entities and relationships.
+3. Sequence Diagram - Explains the task creation process.
+
+## Input Validation
+
+The application checks user input before adding a task.
+
+- Empty input is rejected.
+- Spaces-only input is rejected.
+- Valid task names are accepted.
+- Clear error messages are displayed.
+
+## Project Structure
+
+Task Manager/
+|
+|-- index.html
+|-- style.css
+|-- script.js
+|-- README.md
+|
+|-- docs/
+    |-- class-diagram.md
+    |-- er-diagram.md
+    |-- sequence-diagram.md
 
 ## How to Run
 
-1. Clone the repository:
+1. Open the project in VS Code.
+2. Open index.html using Live Server.
+3. Enter a task.
+4. Click Add Task.
 
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
+## Conclusion
 
-2. Open the project folder.
-
-3. Open `index.html` in your web browser.
-
-## Git Workflow
-- Main branch for stable code.
-- Feature branches for new development.
-- Pull Requests for reviewing changes.
-- Merge conflicts resolved using Git.
-
-## Version
-v1.0.0
-
-## Author
-Task Manager Project – Day 1 Git Branching Practice
+This project demonstrates basic task management,
+input validation and UML architecture mapping.

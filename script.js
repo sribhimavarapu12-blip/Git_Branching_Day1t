@@ -1,13 +1,22 @@
 
 function addTask() {
     const input = document.getElementById("taskInput");
+    const taskList = document.getElementById("taskList");
+    const errorMessage = document.getElementById("errorMessage");
+
     const task = input.value.trim();
 
+    // Validate user input
     if (task === "") {
-        alert("Please enter a task!");
+        errorMessage.textContent = "Please enter a task!";
+        errorMessage.style.color = "red";
         return;
     }
 
+    // Clear previous error message
+    errorMessage.textContent = "";
+
+    // Create a new task
     const li = document.createElement("li");
 
     const taskText = document.createElement("span");
@@ -19,7 +28,8 @@ function addTask() {
     });
 
     li.appendChild(taskText);
-    document.getElementById("taskList").appendChild(li);
+    taskList.appendChild(li);
 
+    // Clear input after adding task
     input.value = "";
 }
